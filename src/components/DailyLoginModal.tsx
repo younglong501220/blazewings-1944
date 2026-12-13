@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { DAILY_REWARDS, canClaimDailyBonus, getTimeUntilNextClaim } from '../game/dailyBonus';
 import { sound } from '../game/audio';
-import pilotWings from '../assets/images/ww2_pilot_wings_1791024133758.jpg';
+import pilotWings from '../assets/images/ww2_pilot_wings_1791024133758.webp';
 import {
   Gift,
   Coins,

@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { MissionConfig, PlaneModelType, WingmanType } from '../game/types';
 import { WINGMEN_CONFIGS } from '../game/missions';
 import { sound } from '../game/audio';
-import pilotWings from '../assets/images/ww2_pilot_wings_1791024133758.jpg';
+import pilotWings from '../assets/images/ww2_pilot_wings_1791024133758.webp';
 import {
   Compass,
   Crosshair,

@@ -4,8 +4,8 @@ import { PlaneModelType, PlayerStats, WingmanType, MissionConfig } from '../game
 import { createPlayerAircraft } from '../game/models';
 import { sound } from '../game/audio';
 import { CAMPAIGN_MISSIONS, WINGMEN_CONFIGS } from '../game/missions';
-import hangarBg from '../assets/images/ww2_hangar_briefing_1791024121984.jpg';
-import pilotWings from '../assets/images/ww2_pilot_wings_1791024133758.jpg';
+import hangarBg from '../assets/images/ww2_hangar_briefing_1791024121984.webp';
+import pilotWings from '../assets/images/ww2_pilot_wings_1791024133758.webp';
 import {
   Shield,
   Zap,

@@ -1,6 +1,6 @@
 import React, { useEffect } from 'react';
 import { MissionStats } from '../game/types';
-import pilotWings from '../assets/images/ww2_pilot_wings_1791024133758.jpg';
+import pilotWings from '../assets/images/ww2_pilot_wings_1791024133758.webp';
 import { RotateCcw, Home, Trophy, Crosshair, ShieldAlert, Award } from 'lucide-react';
 import { sound } from '../game/audio';
 
