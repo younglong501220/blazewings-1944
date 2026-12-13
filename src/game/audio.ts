@@ -1,5 +1,5 @@
 /**
- * Web Audio API Procedural Sound Engine for AirAttack 1944
+ * Web Audio API Procedural Sound Engine for Blazewings 1944
  * Completely self-contained synthesis: no external assets required.
  */
 

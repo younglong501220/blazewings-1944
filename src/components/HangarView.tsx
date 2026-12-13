@@ -297,7 +297,7 @@ export const HangarView: React.FC<HangarViewProps> = ({
           </div>
           <div>
             <div className="font-['Teko'] text-2xl font-bold tracking-wider text-amber-400 uppercase leading-none">
-              極限空戰 1944 · AIRATTACK
+              烈焰雙翼 1944 · BLAZEWINGS
             </div>
             <div className="text-[10px] tracking-widest text-slate-400 uppercase font-['Chakra_Petch']">
               盟軍前線航空作戰基地 · 第 8 航空軍團司令部
